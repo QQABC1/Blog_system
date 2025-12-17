@@ -1,0 +1,16 @@
+
+[
+    {
+        "id": 1,
+        "title": "Blog Post 1",
+        "summary": "This is the summary of blog post 1.",
+        "imageUrl": "/image1.png"
+    },
+    {
+        "id": 2,
+        "title": "Blog Post 2",
+        "summary": "This is the summary of blog post 2.",
+        "imageUrl": "https://picsum.photos/200/300"
+    }
+
+]

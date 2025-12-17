@@ -1,0 +1,40 @@
+# -------------------------- 核心：忽略npm下载的依赖包 --------------------------
+# 所有npm install下载的第三方包目录（最关键的忽略项）
+node_modules/
+
+# -------------------------- npm相关的日志/缓存/配置文件 --------------------------
+# npm的日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# npm的缓存目录（pnpm/yarn也有类似）
+.npm
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store
+
+# package-lock.json/yarn.lock/pnpm-lock.yaml 可选：如果团队统一依赖版本，建议保留（不要忽略）；如果不需要则添加
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# -------------------------- 项目构建/运行产物 --------------------------
+# 前端项目的构建产物（如React/Vue的dist，Node.js的build）
+dist/
+build/
+out/
+dist-ssr/
+*.local
+
+# -------------------------- 编辑器/IDE配置文件（可选，建议添加） --------------------------
+# VSCode
+.vscode/
+.idea/          # IntelliJ/WebStorm
+*.swp           # Vim
+*.swo           # Vim
+.DS_Store       # MacOS系统文件
+Thumbs.db       # Windows系统文件
